@@ -1,37 +1,9 @@
 {
- "fetched": "2026-12-12T19:50:40.949Z",
+ "fetched": "2026-12-13T19:15:51.487Z",
  "accounts": [
   "Sablerite"
  ],
  "days": [
-  [
-   "2025-12-07",
-   0
-  ],
-  [
-   "2025-12-08",
-   0
-  ],
-  [
-   "2025-12-09",
-   0
-  ],
-  [
-   "2025-12-10",
-   0
-  ],
-  [
-   "2025-12-11",
-   0
-  ],
-  [
-   "2025-12-12",
-   0
-  ],
-  [
-   "2025-12-13",
-   0
-  ],
   [
    "2025-12-14",
    0
@@ -1487,9 +1459,25 @@
   [
    "2026-12-12",
    0
+  ],
+  [
+   "2026-12-13",
+   1
   ]
  ],
  "repos": [
+  {
+   "name": "Sablerite/Rust-Goose-Template",
+   "created": "2026-11-21T16:58:33Z",
+   "pushed": "2026-12-13T13:22:23Z",
+   "stars": 1,
+   "languages": {
+    "Rust": 45659,
+    "PowerShell": 42076,
+    "Goose": 5091,
+    "Just": 3967
+   }
+  },
   {
    "name": "Sablerite/Moto",
    "created": "2026-12-06T20:56:52Z",
@@ -1508,17 +1496,6 @@
     "PowerShell": 21021,
     "Just": 5716,
     "Python": 1878
-   }
-  },
-  {
-   "name": "Sablerite/Rust-Goose-Template",
-   "created": "2026-11-21T16:58:33Z",
-   "pushed": "2026-11-21T16:59:17Z",
-   "stars": 1,
-   "languages": {
-    "Rust": 62235,
-    "PowerShell": 24211,
-    "Just": 4187
    }
   },
   {
@@ -1571,6 +1548,12 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Sablerite/Rust-Goose-Template",
+   "sha": "f719691",
+   "message": "Add rename-app, streamline template, and update Goose to v2026.6",
+   "date": "2026-12-13T13:22:19Z"
+  },
   {
    "repo": "Sablerite/wifi-extender-ESP32-S3-WROOM-1",
    "sha": "8992fcf",
