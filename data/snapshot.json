@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T10:39:15.120Z",
+ "fetched": "2026-12-19T10:10:17.321Z",
  "accounts": [
   "Sablerite"
  ],
@@ -1483,18 +1483,22 @@
   [
    "2026-12-18",
    1
+  ],
+  [
+   "2026-12-19",
+   1
   ]
  ],
  "repos": [
   {
    "name": "Sablerite/Rust-Goose-Template",
    "created": "2026-11-21T16:58:33Z",
-   "pushed": "2026-12-13T13:22:23Z",
+   "pushed": "2026-12-18T16:18:11Z",
    "stars": 1,
    "languages": {
-    "Rust": 45659,
+    "Rust": 46241,
     "PowerShell": 42076,
-    "Goose": 5091,
+    "Goose": 5235,
     "Just": 3967
    }
   },
@@ -1568,6 +1572,12 @@
   }
  ],
  "commits": [
+  {
+   "repo": "Sablerite/Rust-Goose-Template",
+   "sha": "5c0bd32",
+   "message": "Halve prime sieve storage in Goose and Rust and verify against trial division",
+   "date": "2026-12-18T16:18:06Z"
+  },
   {
    "repo": "Sablerite/Rust-Goose-Template",
    "sha": "f719691",
